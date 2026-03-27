@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rahul Seeram — AI Engineer & GenAI Creator</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Animated Background -->
+  <canvas id="bgCanvas"></canvas>
+  <div class="noise-overlay"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-logo">RS<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#genai">GenAI</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="mailto:rahulseeram5171@gmail.com" class="nav-cta">Mail Me</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#skills" class="mob-link">Skills</a></li>
+      <li><a href="#projects" class="mob-link">Projects</a></li>
+      <li><a href="#genai" class="mob-link">GenAI</a></li>
+      <li><a href="#certifications" class="mob-link">Certs</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-badge reveal-up">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+
+      <div class="profile-frame reveal-up delay-1">
+        <div class="profile-ring"></div>
+        <img src="profile.jpg" alt="Rahul Seeram" class="profile-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+        <div class="profile-fallback">RS</div>
+      </div>
+
+      <h1 class="hero-name reveal-up delay-2">Rahul Seeram</h1>
+
+      <div class="hero-title reveal-up delay-3">
+        <span id="typed-text"></span><span class="cursor">|</span>
+      </div>
+
+      <p class="hero-tagline reveal-up delay-4">
+        Building intelligent visual systems and AI-powered creative experiences<br>
+        that sit at the intersection of engineering precision and artistic vision.
+      </p>
+
+      <div class="hero-cta reveal-up delay-5">
+        <a href="#projects" class="btn-primary">View Work</a>
+        <a href="#contact" class="btn-secondary">Let's Connect</a>
+      </div>
+
+      <div class="hero-stats reveal-up delay-5">
+        <div class="stat">
+          <span class="stat-num">3+</span>
+          <span class="stat-label">AI Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">4+</span>
+          <span class="stat-label">Certifications</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">B.Tech</span>
+          <span class="stat-label">CSE @ LPU</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about">
+    <div class="container">
+      <div class="section-label reveal-up">About Me</div>
+      <h2 class="section-title reveal-up">Turning Data Into<br><span class="gradient-text">Visual Intelligence</span></h2>
+
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <p>
+            I'm a final-year B.Tech Computer Science student at Lovely Professional University with a deep focus on <strong>Machine Learning, Computer Vision, and Generative AI</strong>. I don't just build models — I engineer systems that see, understand, and create.
+          </p>
+          <p>
+            My work sits at the intersection of applied AI research and production-ready software. Whether it's detecting driver fatigue in real time, forecasting crop yields from thermal imagery, or matching resumes with semantic intelligence — I design solutions that are <strong>scalable, modular, and impactful</strong>.
+          </p>
+          <p>
+            What drives me is the creative potential of AI: using generative models not just as tools, but as collaborators in building new kinds of visual and cognitive experiences. I'm actively seeking opportunities in <strong>AI creative production, computer vision engineering, and GenAI applications</strong>.
+          </p>
+          <div class="about-links">
+            <a href="https://github.com/Rahulseeram" target="_blank" class="link-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/rahul-seeram" target="_blank" class="link-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <div class="about-cards reveal-right">
+          <div class="about-card">
+            <div class="card-icon">🧠</div>
+            <div class="card-content">
+              <h4>ML & Deep Learning</h4>
+              <p>CNNs, Random Forests, Regression — building models that generalize.</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="card-icon">👁️</div>
+            <div class="card-content">
+              <h4>Computer Vision</h4>
+              <p>OpenCV pipelines, real-time inference, multimodal image analysis.</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="card-icon">✨</div>
+            <div class="card-content">
+              <h4>Generative AI</h4>
+              <p>Prompt engineering, AI-assisted creativity, GenAI application design.</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="card-icon">⚙️</div>
+            <div class="card-content">
+              <h4>Backend Architecture</h4>
+              <p>FastAPI-compatible, modular, scalable AI inference pipelines.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-label reveal-up">Technical Arsenal</div>
+      <h2 class="section-title reveal-up">Skills &amp; <span class="gradient-text">Expertise</span></h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-category reveal-up delay-1">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🤖</span>
+            <h3>ML / Deep Learning</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">TensorFlow</span>
+            <span class="tag">PyTorch</span>
+            <span class="tag">scikit-learn</span>
+            <span class="tag">CNN</span>
+            <span class="tag">Random Forest</span>
+            <span class="tag">Regression Models</span>
+            <span class="tag">TF-IDF / NLP</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up delay-2">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">👁️</span>
+            <h3>Computer Vision</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">OpenCV</span>
+            <span class="tag">Image Processing</span>
+            <span class="tag">Thermal Imaging</span>
+            <span class="tag">Feature Extraction</span>
+            <span class="tag">Real-Time Inference</span>
+            <span class="tag">Multimodal Datasets</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up delay-3">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">✨</span>
+            <h3>Generative AI</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">Prompt Engineering</span>
+            <span class="tag">GenAI Workflows</span>
+            <span class="tag">AI-Assisted Design</span>
+            <span class="tag">Creative AI</span>
+            <span class="tag">LLM Integration</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up delay-4">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">💻</span>
+            <h3>Programming</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">Python</span>
+            <span class="tag">C++</span>
+            <span class="tag">Java</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">HTML / CSS</span>
+            <span class="tag">Flask</span>
+            <span class="tag">FastAPI</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up delay-5">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🛠️</span>
+            <h3>Tools & Platforms</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">Git & GitHub</span>
+            <span class="tag">Google Colab</span>
+            <span class="tag">Jupyter Notebook</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Pandas</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-label reveal-up">Featured Work</div>
+      <h2 class="section-title reveal-up">Selected <span class="gradient-text">Projects</span></h2>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card reveal-up delay-1">
+          <div class="project-visual" style="background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);">
+            <div class="project-visual-icon">👁️</div>
+            <div class="project-tag-floating">Computer Vision</div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="project-date">Nov 2025</span>
+              <a href="https://github.com/Rahulseeram" target="_blank" class="project-gh-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                View Code
+              </a>
+            </div>
+            <h3 class="project-title">Driver Drowsiness Detection</h3>
+            <p class="project-problem"><strong>Problem:</strong> Drowsy driving causes thousands of fatalities annually. Real-time automated detection is critical for road safety.</p>
+            <p class="project-solution"><strong>Solution:</strong> Built a Python backend with FastAPI-compatible architecture that processes image/video frames and returns real-time inference results. Designed modular, distributed frame processing to support concurrent AI evaluation agents.</p>
+            <div class="project-stack">
+              <span class="stack-pill">Python</span>
+              <span class="stack-pill">Deep Learning</span>
+              <span class="stack-pill">OpenCV</span>
+              <span class="stack-pill">FastAPI</span>
+              <span class="stack-pill">MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal-up delay-2">
+          <div class="project-visual" style="background: linear-gradient(135deg, #0a2e0a, #1a5c1a, #0d3d0d);">
+            <div class="project-visual-icon">🌱</div>
+            <div class="project-tag-floating">ML + Vision</div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="project-date">Apr 2025</span>
+              <a href="https://github.com/Rahulseeram" target="_blank" class="project-gh-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                View Code
+              </a>
+            </div>
+            <h3 class="project-title">Real-Time Crop Growth Forecasting</h3>
+            <p class="project-problem"><strong>Problem:</strong> Farmers lack data-driven tools to predict crop yield and growth stages from field imagery, leading to inefficient decisions.</p>
+            <p class="project-solution"><strong>Solution:</strong> Designed an OpenCV preprocessing pipeline for thermal and visual crop images (denoising, contrast adjustment, feature extraction). Built and benchmarked CNN, Random Forest, and Regression models for yield prediction. Delivered rich visual insights via heatmaps and image overlays.</p>
+            <div class="project-stack">
+              <span class="stack-pill">Python</span>
+              <span class="stack-pill">OpenCV</span>
+              <span class="stack-pill">CNN</span>
+              <span class="stack-pill">Random Forest</span>
+              <span class="stack-pill">Thermal Imaging</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card reveal-up delay-3">
+          <div class="project-visual" style="background: linear-gradient(135deg, #1a0533, #3d0f6b, #1a0533);">
+            <div class="project-visual-icon">🤝</div>
+            <div class="project-tag-floating">NLP + AI</div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="project-date">Apr 2025</span>
+              <a href="https://github.com/Rahulseeram" target="_blank" class="project-gh-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                View Code
+              </a>
+            </div>
+            <h3 class="project-title">Resume Matcher AI</h3>
+            <p class="project-problem"><strong>Problem:</strong> Manual resume screening is biased and slow. Recruiters need fair, intelligent candidate-job alignment scoring at scale.</p>
+            <p class="project-solution"><strong>Solution:</strong> Built a TF-IDF vectorization pipeline to extract and represent skills from resumes and job descriptions. Applied scikit-learn similarity scoring for candidate–job alignment. Delivered results via a Flask web interface with an interactive compatibility dashboard.</p>
+            <div class="project-stack">
+              <span class="stack-pill">Python</span>
+              <span class="stack-pill">NLP</span>
+              <span class="stack-pill">TF-IDF</span>
+              <span class="stack-pill">scikit-learn</span>
+              <span class="stack-pill">Flask</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GEN AI SECTION ===== -->
+  <section id="genai">
+    <div class="container">
+      <div class="section-label reveal-up">Creative Intelligence</div>
+      <h2 class="section-title reveal-up">GenAI &amp; <span class="gradient-text">Creative Vision</span></h2>
+
+      <p class="genai-intro reveal-up">
+        Beyond engineering, I explore the creative frontier of AI — where generative models become tools for visual storytelling, world-building, and artistic expression.
+      </p>
+
+      <div class="genai-grid">
+
+        <div class="genai-card prompt-card reveal-left">
+          <div class="genai-card-label">Prompt Engineering</div>
+          <div class="prompt-showcase">
+            <div class="prompt-item active" data-index="0">
+              <div class="prompt-text">
+                <span class="prompt-prefix">Prompt —</span>
+                "A hyper-realistic neural network visualized as a glowing city at night, each neuron a skyscraper, synapses as neon bridges, cinematic 8K render, Unreal Engine 5"
+              </div>
+              <div class="prompt-output">
+                <div class="mock-image" style="background: radial-gradient(ellipse at center, #1a0a3e 0%, #0d0620 50%, #000 100%);">
+                  <div class="mock-city">
+                    <div class="city-lights"></div>
+                    <span class="mock-label">AI-Generated Concept</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="prompt-item" data-index="1">
+              <div class="prompt-text">
+                <span class="prompt-prefix">Prompt —</span>
+                "Photorealistic thermal camera view of wheat crops at golden hour, temperature gradient heatmap overlay, scientific visualization aesthetic, data-art style"
+              </div>
+              <div class="prompt-output">
+                <div class="mock-image" style="background: radial-gradient(ellipse at 30% 60%, #ff6b00 0%, #8b0000 40%, #1a0000 100%);">
+                  <div class="mock-thermal">
+                    <span class="mock-label">AI-Generated Concept</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="prompt-item" data-index="2">
+              <div class="prompt-text">
+                <span class="prompt-prefix">Prompt —</span>
+                "Abstract visualization of machine learning loss curves as mountain ranges, gradient descent as rivers of light, serene futuristic landscape, matte painting style"
+              </div>
+              <div class="prompt-output">
+                <div class="mock-image" style="background: linear-gradient(180deg, #001a3d 0%, #002b5c 30%, #0044aa 60%, #00aaff 100%);">
+                  <div class="mock-mountains">
+                    <span class="mock-label">AI-Generated Concept</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="prompt-nav">
+            <button class="prompt-btn active" data-target="0"></button>
+            <button class="prompt-btn" data-target="1"></button>
+            <button class="prompt-btn" data-target="2"></button>
+          </div>
+        </div>
+
+        <div class="genai-right reveal-right">
+          <div class="genai-info-card">
+            <div class="genai-info-icon">🎨</div>
+            <h3>AI as Creative Medium</h3>
+            <p>I approach generative AI not as a replacement for creativity, but as a new kind of instrument — one that amplifies imagination with computational power.</p>
+          </div>
+          <div class="genai-info-card">
+            <div class="genai-info-icon">🔬</div>
+            <h3>Data → Visual Art</h3>
+            <p>My computer vision work naturally extends into data visualization and AI-generated imagery — turning raw model outputs into compelling visual narratives.</p>
+          </div>
+          <div class="genai-info-card">
+            <div class="genai-info-icon">🚀</div>
+            <h3>Production Thinking</h3>
+            <p>Every GenAI experiment I run is framed around a real use case: how does this output serve a story, a product, or a user experience?</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS ===== -->
+  <section id="certifications">
+    <div class="container">
+      <div class="section-label reveal-up">Credentials</div>
+      <h2 class="section-title reveal-up"><span class="gradient-text">Certifications</span> &amp; Training</h2>
+
+      <div class="certs-grid">
+
+        <div class="cert-card reveal-up delay-1">
+          <div class="cert-img-wrap">
+            <img src="cert1.jpg" alt="ML & Data Science - GeeksforGeeks" onerror="this.style.display='none'; this.parentElement.querySelector('.cert-fallback').style.display='flex'"/>
+            <div class="cert-fallback">
+              <span>🎓</span>
+              <p>GeeksforGeeks</p>
+            </div>
+            <div class="cert-overlay">
+              <a href="#" class="cert-view-btn">View Certificate</a>
+            </div>
+          </div>
+          <div class="cert-info">
+            <h4>Machine Learning &amp; Data Science</h4>
+            <p>GeeksforGeeks · Jul 2024</p>
+            <span class="cert-badge">Python · NumPy · Pandas · 40+ Projects</span>
+          </div>
+        </div>
+
+        <div class="cert-card reveal-up delay-2">
+          <div class="cert-img-wrap">
+            <img src="cert2.jpg" alt="AI & ML - LinkedIn" onerror="this.style.display='none'; this.parentElement.querySelector('.cert-fallback').style.display='flex'"/>
+            <div class="cert-fallback">
+              <span>🏅</span>
+              <p>LinkedIn Learning</p>
+            </div>
+            <div class="cert-overlay">
+              <a href="#" class="cert-view-btn">View Certificate</a>
+            </div>
+          </div>
+          <div class="cert-info">
+            <h4>Artificial Intelligence &amp; Machine Learning</h4>
+            <p>LinkedIn Learning · Feb 2023</p>
+            <span class="cert-badge">AI Fundamentals · ML Algorithms</span>
+          </div>
+        </div>
+
+        <div class="cert-card reveal-up delay-3">
+          <div class="cert-img-wrap">
+            <img src="cert3.jpg" alt="Java C++ PHP - Udemy" onerror="this.style.display='none'; this.parentElement.querySelector('.cert-fallback').style.display='flex'"/>
+            <div class="cert-fallback">
+              <span>💡</span>
+              <p>Udemy</p>
+            </div>
+            <div class="cert-overlay">
+              <a href="#" class="cert-view-btn">View Certificate</a>
+            </div>
+          </div>
+          <div class="cert-info">
+            <h4>Java, C++ &amp; PHP Crash Course</h4>
+            <p>Udemy · Oct 2023</p>
+            <span class="cert-badge">Java · C++ · PHP · OOP</span>
+          </div>
+        </div>
+
+        <div class="cert-card reveal-up delay-4">
+          <div class="cert-img-wrap">
+            <img src="cert4.jpg" alt="Microsoft Hackathon" onerror="this.style.display='none'; this.parentElement.querySelector('.cert-fallback').style.display='flex'"/>
+            <div class="cert-fallback">
+              <span>🏆</span>
+              <p>Microsoft</p>
+            </div>
+            <div class="cert-overlay">
+              <a href="#" class="cert-view-btn">View Certificate</a>
+            </div>
+          </div>
+          <div class="cert-info">
+            <h4>India Tour of Open Source — Punjab Edition</h4>
+            <p>Microsoft Hackathon · Nov 2022</p>
+            <span class="cert-badge">Open Source · Hackathon · Microsoft</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education">
+    <div class="container">
+      <div class="section-label reveal-up">Academic Background</div>
+      <h2 class="section-title reveal-up"><span class="gradient-text">Education</span></h2>
+
+      <div class="edu-timeline">
+
+        <div class="edu-item reveal-left">
+          <div class="edu-dot"></div>
+          <div class="edu-card">
+            <div class="edu-header">
+              <div>
+                <h3>B.Tech — Computer Science &amp; Engineering</h3>
+                <p class="edu-institution">Lovely Professional University, Punjab, India</p>
+              </div>
+              <div class="edu-meta">
+                <span class="edu-year">2022 – Present</span>
+                <span class="edu-grade">CGPA: 7.64</span>
+              </div>
+            </div>
+            <p class="edu-desc">Focused on Machine Learning, Computer Vision, Data Structures, and AI systems. Active participant in hackathons and open-source communities.</p>
+          </div>
+        </div>
+
+        <div class="edu-item reveal-left delay-2">
+          <div class="edu-dot"></div>
+          <div class="edu-card">
+            <div class="edu-header">
+              <div>
+                <h3>Intermediate (Class XII)</h3>
+                <p class="edu-institution">Narayana N120 Shivani Bhavan, Vijayawada, Andhra Pradesh</p>
+              </div>
+              <div class="edu-meta">
+                <span class="edu-year">2020 – 2022</span>
+                <span class="edu-grade">90%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-item reveal-left delay-3">
+          <div class="edu-dot"></div>
+          <div class="edu-card">
+            <div class="edu-header">
+              <div>
+                <h3>Matriculation (Class X)</h3>
+                <p class="edu-institution">Narayana E-Techno School, ENB Vijayawada, Andhra Pradesh</p>
+              </div>
+              <div class="edu-meta">
+                <span class="edu-year">2019 – 2020</span>
+                <span class="edu-grade">87.8%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-label reveal-up">Get In Touch</div>
+      <h2 class="section-title reveal-up">Let's <span class="gradient-text">Build Together</span></h2>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <p class="contact-intro">
+            Whether you're building the next AI creative tool, computer vision pipeline, or generative media platform — I'd love to be part of it.
+          </p>
+          <div class="contact-details">
+            <a href="mailto:rahulseeram5171@gmail.com" class="contact-item">
+              <div class="contact-item-icon">✉️</div>
+              <div>
+                <span class="contact-item-label">Email</span>
+                <span class="contact-item-value">rahulseeram5171@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://github.com/Rahulseeram" target="_blank" class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </div>
+              <div>
+                <span class="contact-item-label">GitHub</span>
+                <span class="contact-item-value">github.com/Rahulseeram</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/rahul-seeram" target="_blank" class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </div>
+              <div>
+                <span class="contact-item-label">LinkedIn</span>
+                <span class="contact-item-value">linkedin.com/in/rahul-seeram</span>
+              </div>
+            </a>
+            <div class="contact-item">
+              <div class="contact-item-icon">📱</div>
+              <div>
+                <span class="contact-item-label">Phone</span>
+                <span class="contact-item-value">+91 9848844337</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- <form class="contact-form reveal-right" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="e.g. Sarah Johnson" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="you@company.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="e.g. GenAI Artist Role — Teevra Studios" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about the opportunity or project..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary form-submit" id="submitBtn">
+            <span>Send Message</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2L15 22 11 13 2 9l20-7z"/></svg>
+          </button>
+          <div class="form-success" id="formSuccess">✅ Message sent! I'll get back to you soon.</div>
+        </form> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">RS<span class="dot">.</span></div>
+      <p class="footer-copy">© 2025 Rahul Seeram. Built with precision and passion.</p>
+      <div class="footer-links">
+        <a href="https://github.com/Rahulseeram" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/rahul-seeram" target="_blank">LinkedIn</a>
+        <a href="mailto:rahulseeram5171@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
